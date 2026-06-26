@@ -1,0 +1,684 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>University Website Design - Easy Tutorials</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"> 
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">  
+                <i class="fa fa-close" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+            <h1>OUR COURSES</h1>
+
+<p style="color: chocolate;">
+Discover a wide range of professional and certification courses designed to enhance your skills, boost your confidence <br> and unlock new career opportunities in the digital age.
+</p>
+    </section>
+    
+    
+<!---------- course ----------->
+<section class="why-us">
+
+    <div class="section-title">
+        <span>WHY CHOOSE US</span>
+        <h1>Why Students Choose IT-WORLD</h1>
+    </div>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <i class="fa fa-laptop"></i>
+            <h3>Practical Learning</h3>
+            <p>Hands-on training with real projects and assignments.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa fa-certificate"></i>
+            <h3>Certified Courses</h3>
+            <p>Industry-recognized and professional certifications.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa fa-users"></i>
+            <h3>Expert Trainers</h3>
+            <p>Learn from experienced faculty and industry experts.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa fa-briefcase"></i>
+            <h3>Career Support</h3>
+            <p>Interview preparation and career guidance support.</p>
+        </div>
+
+    </div>
+
+</section>
+    
+    <section class="course-explorer">
+
+    <div class="section-title">
+        <span>OUR COURSES</span>
+        <h1>Explore Career-Oriented Programs</h1>
+        <p>Click on any course to view complete details.</p>
+    </div>
+
+    <div class="course-grid">
+
+       <div class="course-card" onclick="toggleCourse('rscit')">
+
+    <div class="course-badge"></div>
+
+    <i class="fa fa-desktop"></i>
+
+    <h3>RS-CIT</h3>
+
+    <p class="course-duration">
+        <i class="fa fa-clock-o"></i> 3 Months
+    </p>
+
+
+</div>
+      <div class="course-card" onclick="toggleCourse('web')">
+
+    <div class="course-badge"></div>
+
+    <i class="fa fa-code"></i>
+
+    <h3>Web Development</h3>
+
+    <p class="course-duration">
+        <i class="fa fa-clock-o"></i> 6 Months
+    </p>
+
+</div>
+    <div class="course-card" onclick="toggleCourse('python')">
+
+    <div class="course-badge"></div>
+
+    <i class="fa fa-terminal"></i>
+
+    <h3>Python Programming</h3>
+
+    <p class="course-duration">
+        <i class="fa fa-clock-o"></i> 3 Months
+    </p>
+
+    </div>
+
+       <div class="course-card" onclick="toggleCourse('cpp')">
+
+    <div class="course-badge"></div>
+
+    <i class="fa fa-cogs"></i>
+
+    <h3>C++ Programming</h3>
+
+    <p class="course-duration">
+        <i class="fa fa-clock-o"></i> 4 Months
+    </p> 
+
+</div>
+
+       <div class="course-card" onclick="toggleCourse('autocad')">
+
+    <div class="course-badge"></div>
+
+    <i class="fa fa-building"></i>
+
+    <h3>AutoCAD</h3>
+
+    <p class="course-duration">
+        <i class="fa fa-clock-o"></i> 6 Months
+    </p>
+
+</div>
+
+       <div class="course-card" onclick="toggleCourse('graphic')">
+
+    <div class="course-badge"></div>
+
+    <i class="fa fa-paint-brush"></i>
+
+    <h3>Graphic Designing</h3>
+
+    <p class="course-duration">
+        <i class="fa fa-clock-o"></i> 4 Months
+    </p>
+    
+</div>
+
+    </div>
+
+    <div class="course-details" id="courseDetails">
+        <h3 style="color: chocolate;">Click on any course to view complete details.</h3>
+    </div>
+</section>
+ <section class="placement">
+   <div class="section-title">
+        <span>CAREER SUPPORT</span>
+
+    <h1 style="color: chocolate;">Career & Placement Support</h1>
+
+    <p>
+        We provide career guidance, interview preparation,
+        resume building and job assistance to help students
+        achieve their professional goals.
+    </p>
+    </div>
+
+</section>
+<section class="learning-path">
+
+    <div class="section-title">
+        <span>LEARNING PROCESS</span>
+        <h1>Your Journey To Success</h1>
+    </div>
+
+    <div class="path-grid">
+
+        <div class="path-step">
+            <span>></span>
+            <h3>Enroll</h3>
+        </div>
+
+        <div class="path-step">
+            <span>>></span>
+            <h3>Learn</h3>
+        </div>
+
+        <div class="path-step">
+            <span>>>></span>
+            <h3>Practice</h3>
+        </div>
+
+        <div class="path-step">
+            <span>>>>></span>
+            <h3>Certification</h3>
+        </div>
+
+        <div class="path-step">
+            <span>>>>>></span>
+            <h3>Career Growth</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="additional-course">
+
+    <div class="add-course-title">
+        <span>ADDITIONAL COURSES</span>
+        <h1>Language & Communication Programs</h1>
+        <p>
+            Enhance your communication skills and prepare for global opportunities
+            through our professional language training programs.
+        </p>
+    </div>
+
+    <div class="add-course-grid">
+
+        <div class="add-course-card">
+            <div class="course-icon">
+                <i class="fa fa-comments"></i>
+            </div>
+
+            <h2>Spoken English</h2>
+
+            <p>
+                Improve speaking confidence, grammar, vocabulary,
+                communication skills, public speaking and interview preparation.
+            </p>
+
+            <ul>
+                <li>✓ Daily Speaking Practice</li>
+                <li>✓ Personality Development</li>
+                <li>✓ Interview Preparation</li>
+                <li>✓ Group Discussions</li>
+            </ul>
+
+            <a href="contact.html" class="hero-btn">
+                Enroll Now
+            </a>
+        </div>
+
+        <div class="add-course-card">
+            <div class="course-icon">
+                <i class="fa fa-globe"></i>
+            </div>
+
+            <h2>IELTS Preparation</h2>
+
+            <p>
+                Comprehensive IELTS coaching covering Listening,
+                Reading, Writing and Speaking modules.
+            </p>
+
+            <ul>
+                <li>✓ Academic & General IELTS</li>
+                <li>✓ Mock Tests</li>
+                <li>✓ Band Score Improvement</li>
+                <li>✓ Study Abroad Guidance</li>
+            </ul>
+
+            <a href="contact.html" class="hero-btn">
+                Enroll Now
+            </a>
+        </div>
+
+    </div>
+
+</section>
+<section class="success-section">
+
+    <div class="success-box">
+        <h2>10000+</h2>
+        <p>Students Trained</p>
+    </div>
+
+    <div class="success-box">
+        <h2>15+</h2>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="success-box">
+        <h2>10+</h2>
+        <p>Professional Courses</p>
+    </div>
+
+    <div class="success-box">
+        <h2>95%</h2>
+        <p>Student Satisfaction</p>
+    </div>
+
+</section>
+    
+<!---------- Facilities ---------->
+         <section class="facility-modern">
+
+    <div class="facility-heading">
+        <span>WHY CHOOSE IT-WORLD</span>
+        <h1>Everything You Need To Build A Successful Career</h1>
+        <p>
+            Modern infrastructure, expert trainers and practical learning
+            experience designed for student success.
+        </p>
+    </div>
+
+    <div class="facility-wrapper">
+
+        <div class="facility-item">
+            <div class="facility-icon">
+                <i class="fa fa-desktop"></i>
+            </div>
+
+            <div class="facility-content">
+                <h3>Advanced Computer Labs</h3>
+                <p>
+                    High-performance systems with latest software,
+                    coding tools and internet connectivity.
+                </p>
+            </div>
+        </div>
+
+        <div class="facility-item">
+            <div class="facility-icon">
+                <i class="fa fa-laptop"></i>
+            </div>
+
+            <div class="facility-content">
+                <h3>Smart Classrooms</h3>
+                <p>
+                    Projector-enabled classrooms for interactive
+                    and engaging learning sessions.
+                </p>
+            </div>
+        </div>
+
+        <div class="facility-item">
+            <div class="facility-icon">
+                <i class="fa fa-code"></i>
+            </div>
+
+            <div class="facility-content">
+                <h3>Practical Training</h3>
+                <p>
+                    Learn through assignments, live projects
+                    and real-world applications.
+                </p>
+            </div>
+        </div>
+
+        <div class="facility-item">
+            <div class="facility-icon">
+                <i class="fa fa-users"></i>
+            </div>
+
+            <div class="facility-content">
+                <h3>Career Support</h3>
+                <p>
+                    Resume building, interview preparation
+                    and professional guidance.
+                </p>
+            </div>
+        </div>
+
+        <div class="facility-item">
+            <div class="facility-icon">
+                <i class="fa fa-certificate"></i>
+            </div>
+
+            <div class="facility-content">
+                <h3>Certified Programs</h3>
+                <p>
+                    Government and industry-recognized
+                    certifications after course completion.
+                </p>
+            </div>
+        </div>
+
+        <div class="facility-item">
+            <div class="facility-icon">
+                <i class="fa fa-clock-o"></i>
+            </div>
+
+            <div class="facility-content">
+                <h3>Flexible Timings</h3>
+                <p>
+                    Morning, afternoon and evening batches
+                    for students and working professionals.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="enroll-section">
+
+    <h1>Ready To Start Your Career Journey?</h1>
+
+    <p>
+        Join IT-WORLD today and gain industry-ready skills through
+        practical training, expert guidance and professional certification.
+    </p>
+
+    <a href="contact.html" class="enroll-btn">
+        ENROLL NOW
+    </a>
+
+</section>
+  
+  
+<!----JavaScript for toggle menu---->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+    }
+</script>
+
+<script>
+
+const courseData = {
+
+rscit: `
+<h2>RS-CIT (Rajasthan State Certificate in Information Technology)</h2>
+
+<p>
+RS-CIT is a government-recognized computer literacy course conducted through RKCL. This course helps students develop essential computer and digital skills required in today's world.
+</p>
+
+<p><b>Duration:</b> 3 Months</p>
+<p><b>Fees:</b> ₹3,500</p>
+<p><b>Certification:</b> RKCL Approved Certificate</p>
+
+<h3>What You Will Learn</h3>
+
+<ul>
+<li>Computer Fundamentals</li>
+<li>Operating System Basics</li>
+<li>Internet & Email</li>
+<li>MS Word</li>
+<li>MS Excel</li>
+<li>MS PowerPoint</li>
+<li>Digital Payments</li>
+<li>Cyber Security Basics</li>
+<li>E-Governance Services</li>
+<li>Online Applications</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+
+<ul>
+<li>Computer Operator</li>
+<li>Data Entry Operator</li>
+<li>Office Assistant</li>
+<li>Government Exam Eligibility</li>
+</ul>
+
+<a href="contact.html" class="hero-btn">ENROLL NOW</a>
+`,
+
+web: `
+<h2>Web Development</h2>
+
+<p>
+Learn complete website development from beginner to professional level. Students will create responsive websites, portfolios, business websites and modern web applications.
+</p>
+
+<p><b>Duration:</b> 6 Months</p>
+<p><b>Fees:</b> ₹8,000</p>
+<p><b>Certification:</b> IT-WORLD Professional Certificate</p>
+
+<h3>What You Will Learn</h3>
+
+<ul>
+<li>HTML5 Fundamentals</li>
+<li>CSS3 & Responsive Design</li>
+<li>Bootstrap Framework</li>
+<li>JavaScript</li>
+<li>DOM Manipulation</li>
+<li>Git & GitHub</li>
+<li>React Basics</li>
+<li>Website Hosting</li>
+<li>Portfolio Development</li>
+<li>Live Projects</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+
+<ul>
+<li>Frontend Developer</li>
+<li>Web Designer</li>
+<li>Full Stack Developer</li>
+<li>Freelancer</li>
+</ul>
+
+<a href="contact.html" class="hero-btn">ENROLL NOW</a>
+`,
+
+python: `
+<h2>Python Programming</h2>
+
+<p>
+Python is one of the most popular programming languages used in
+Web Development, Automation, Artificial Intelligence and Data Science.
+</p>
+
+<p><b>Duration:</b> 3 Months</p>
+<p><b>Fees:</b> ₹6,000</p>
+<p><b>Certification:</b> IT-WORLD Certificate</p>
+
+<h3>What You Will Learn</h3>
+
+<ul>
+<li>Python Basics</li>
+<li>Variables & Data Types</li>
+<li>Loops & Functions</li>
+<li>Object Oriented Programming</li>
+<li>File Handling</li>
+<li>Database Connectivity</li>
+<li>Mini Projects</li>
+<li>Automation</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+
+<ul>
+<li>Python Developer</li>
+<li>Data Analyst</li>
+<li>AI Engineer</li>
+<li>Automation Engineer</li>
+</ul>
+
+<a href="contact.html" class="hero-btn">
+ENROLL NOW
+</a>
+`,
+cpp: `
+<h2>C++ Programming</h2>
+
+<p>
+C++ is one of the most powerful programming languages used for software development, application development and competitive programming.
+</p>
+
+<p><b>Duration:</b> 4 Months</p>
+<p><b>Fees:</b> ₹6,000</p>
+<p><b>Certification:</b> IT-WORLD Professional Certificate</p>
+
+<h3>What You Will Learn</h3>
+
+<ul>
+<li>C++ Fundamentals</li>
+<li>Variables & Data Types</li>
+<li>Conditional Statements</li>
+<li>Loops & Functions</li>
+<li>Arrays & Strings</li>
+<li>Pointers</li>
+<li>Object Oriented Programming</li>
+<li>Inheritance & Polymorphism</li>
+<li>Mini Projects</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+
+<ul>
+<li>Software Developer</li>
+<li>Application Developer</li>
+<li>Game Developer</li>
+<li>Programmer</li>
+</ul>
+
+<a href="contact.html" class="hero-btn">ENROLL NOW</a>
+`,
+
+autocad: `
+<h2>AutoCAD</h2>
+
+<p>
+AutoCAD is a professional drafting and designing software widely used by Civil Engineers, Mechanical Engineers, Architects and Interior Designers.
+</p>
+
+<p><b>Duration:</b> 6 Months</p>
+<p><b>Fees:</b> ₹12,000</p>
+<p><b>Certification:</b> IT-WORLD Professional Certificate</p>
+
+<h3>What You Will Learn</h3>
+
+<ul>
+<li>AutoCAD Interface</li>
+<li>2D Drafting</li>
+<li>3D Modeling</li>
+<li>Dimensioning & Annotation</li>
+<li>Architectural Drawings</li>
+<li>Mechanical Design</li>
+<li>Layout & Plotting</li>
+<li>Industry Projects</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+
+<ul>
+<li>CAD Designer</li>
+<li>Draftsman</li>
+<li>Civil CAD Engineer</li>
+<li>Architectural Designer</li>
+</ul>
+
+<a href="contact.html" class="hero-btn">ENROLL NOW</a>
+`,
+
+graphic: `
+<h2>Graphic Designing</h2>
+
+<p>
+Graphic Designing focuses on creating visual content for branding, marketing, advertising and digital media using professional design tools.
+</p>
+
+<p><b>Duration:</b> 4 Months</p>
+<p><b>Fees:</b> ₹7,000</p>
+<p><b>Certification:</b> IT-WORLD Professional Certificate</p>
+
+<h3>Software Covered</h3>
+
+<ul>
+<li>Adobe Photoshop</li>
+<li>CorelDRAW</li>
+<li>Adobe Illustrator</li>
+<li>Canva Pro</li>
+</ul>
+
+<h3>Projects Included</h3>
+
+<ul>
+<li>Logo Design</li>
+<li>Banner Design</li>
+<li>Poster Design</li>
+<li>Social Media Creatives</li>
+<li>Business Cards</li>
+<li>Brand Identity Design</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+
+<ul>
+<li>Graphic Designer</li>
+<li>Creative Designer</li>
+<li>Branding Specialist</li>
+<li>Freelancer</li>
+</ul>
+
+<a href="contact.html" class="hero-btn">ENROLL NOW</a>
+`,
+
+};
+
+function toggleCourse(course){
+document.getElementById("courseDetails").innerHTML =
+courseData[course];
+}
+</script> 
+
+</body>
+</html>    

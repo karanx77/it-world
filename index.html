@@ -1,0 +1,491 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>University Website Design - Easy Tutorials</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"> 
+</head>
+<body>
+    <section class="header">
+        
+        <nav>
+            <a href="index.html"><img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">  
+                <i class="fa fa-close" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+       <div class="hero-slider">
+
+    <div class="slide active">
+        <img src="images/background1.jpg" style="width:100%; height:100%; object-fit:cover;">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1 style="color: aliceblue;">Welcome to IT-WORLD</h1>
+            <h2>A Professional Institute of Computer Education</h2>
+            <p>
+                Empowering students with quality education,
+                practical training and innovative learning.
+            </p>
+
+            <a href="#courses" class="slider-btn">
+               EXPLORE COURSES
+            </a>
+        </div>
+    </div>
+
+    <div class="slide">
+        <img src="images/hero slider 1.jpeg">
+        <div class="overlay"></div>
+    </div>
+
+    <div class="slide">
+        <img src="images/hero slider 3.jpeg">
+        <div class="overlay"></div>
+    </div>
+
+    <div class="slide">
+        <img src="images/auto.jpg">
+        <div class="overlay"></div>
+    </div>
+
+    <div class="slide">
+        <img src="images/editing.jpg"> 
+        <div class="overlay"></div>
+    </div>
+
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+
+    <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+</div>
+    </section>
+
+    <!---why choose us---->
+    <section class="why-us">
+
+    <h1>Why Choose IT-WORLD?</h1>
+    <p>Building Skills, Confidence and Successful Careers.</p>
+
+    <div class="row">
+
+        <div class="why-box">
+            <i class="fa fa-laptop"></i>
+            <h3>Modern Computer Labs</h3>
+            <p>Latest computers with practical training.</p>
+        </div>
+
+        <div class="why-box">
+            <i class="fa fa-graduation-cap"></i>
+            <h3>Expert Faculty</h3>
+            <p>Experienced trainers and mentors.</p>
+        </div>
+
+        <div class="why-box">
+            <i class="fa fa-certificate"></i>
+            <h3>Certified Courses</h3>
+            <p>Government and industry recognized courses.</p>
+        </div>
+
+        <div class="why-box">
+            <i class="fa fa-briefcase"></i>
+            <h3>Career Support</h3>
+            <p>Interview preparation and career guidance.</p>
+        </div>
+
+    </div>
+
+</section>   
+
+<!---------- course ----------->
+    
+   <section class="announcement-bar">
+    <section class="stats-section">
+
+    <div class="stat-card">
+        <h2>10000+</h2>
+        <p>Students Trained</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>10+</h2>
+        <p>Courses</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>15+</h2>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>100%</h2>
+        <p>Practical Training</p>
+    </div>
+
+</section>
+    <marquee>
+        🎓 Admissions Open 2026 | RS-CIT | O-Level | Tally Prime | AutoCAD | Limited Seats Available
+    </marquee>
+</section>
+
+<!---------- explore courses ---------->
+
+<section class="explore-courses">
+
+    <h2>Explore Courses</h2>
+
+    <div class="explore-grid">
+        <div class="explore-card" onclick="window.location.href='course.html'">
+             <i class="fa fa-book"></i>
+             <h3>Courses</h3>
+        </div>
+
+        <div class="explore-card">
+            <i class="fa fa-desktop"></i>
+            <h3>Classroom</h3>
+        </div>
+
+        <div class="explore-card">
+            <i class="fa fa-folder-open"></i>
+            <h3>Study Materials</h3>
+        </div>
+
+        <div class="explore-card">
+            <i class="fa fa-laptop"></i>
+            <h3>Test Series</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!---------- callback ---------->
+
+
+<section class="callback-section"id ="callback">
+
+    <div class="callback-left">
+
+        <div class="icon-circle">
+            🚀
+        </div>
+
+        <h1>Request a Callback</h1>
+
+        <p>Our team will contact you and guide you about courses and admissions.</p>
+
+        <div class="progress-bar">
+            <span></span>
+        </div>
+
+    </div>
+
+    <div class="callback-right">
+
+        <form>
+
+            <input type="text" placeholder="Full Name">
+
+            <input type="tel" placeholder="Mobile Number">
+
+            <select>
+                <option>Select Course</option>
+                <option>RS-CIT</option>
+                <option>O-Level</option>
+                <option>Tally Prime</option>
+                <option>AutoCAD</option>
+                <option>English Spoken</option>
+                <option>IELTS</option>
+                <option>Web Development</option>
+            </select>
+
+            <button type="submit">
+                Let's Get Started
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+    
+<!---------- campus ---------->
+    
+    <section class="campus">
+        <h1 style="text-align: center;">Our Branches</h1>
+      <p style="text-align: center;" >Serving Students Across Rajasthan</p>
+            <div class="row">
+                <div class="campus-col">
+                    <img src="images/london.png">
+                    <div class="layer">
+                        <h3>Jaipur</h3>
+                    </div>
+                </div>
+                <div class="campus-col">
+                    <img src="images/newyork.png">
+                    <div class="layer">
+                        <h3>Jhunjhunu</h3>
+                    </div>
+                </div>
+                <div class="campus-col">
+                    <img src="images/washington.png">
+                    <div class="layer">
+                        <h3>Sikar</h3>
+                    </div>
+                </div>
+                
+            </div>
+    </section>
+    
+<!---------- student succes ---------->
+<section class="success-journey">
+
+    <div class="journey-heading">
+        <h1>Student Success Journey</h1>
+        <p>
+            Follow a structured path from admission to career success with IT-WORLD.
+        </p>
+    </div>
+
+    <div class="journey-container">
+
+        <div class="journey-step">
+            <span>1</span>
+            <i class="fa fa-user-plus"></i>
+            <h3>Admission</h3>
+            <p>Choose the right course and begin your learning journey.</p>
+        </div>
+
+        <div class="journey-step">
+            <span>2</span>
+            <i class="fa fa-book"></i>
+            <h3>Learning</h3>
+            <p>Learn concepts through expert faculty and practical sessions.</p>
+        </div>
+
+        <div class="journey-step">
+            <span>3</span>
+            <i class="fa fa-laptop"></i>
+            <h3>Practice</h3>
+            <p>Work on assignments, projects and real-world applications.</p>
+        </div>
+
+        <div class="journey-step">
+            <span>4</span>
+            <i class="fa fa-certificate"></i>
+            <h3>Certification</h3>
+            <p>Get recognized certificates after successful completion.</p>
+        </div>
+
+        <div class="journey-step">
+            <span>5</span>
+            <i class="fa fa-briefcase"></i>
+            <h3>Career Growth</h3>
+            <p>Build confidence and prepare for jobs and future opportunities.</p>
+        </div>
+
+    </div>
+
+</section>
+    
+    
+<!---------- testimonials ---------->
+    
+    <section class="testimonials">
+        <h1>What Our Student Says</h1>
+        <p>it-world student say about it-world.</p>
+            <div class="row">
+                <div class="testimonial-col">
+                    <img src="images/user1.jpg">
+                    <div> 
+                        <p>This institute helped me improve my technical skills and confidence. The teachers are very supportive and the learning environment is excellent.".</p>
+                        <h3>Priya Sharma</h3>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-o"></i>
+                    </div>
+                </div>
+                <div class="testimonial-col">
+                    <img src="images/user2.jpg">
+                    <div>
+                        <p>"I had a wonderful learning experience. The faculty members are experienced and always ready to help students.".</p>
+                        <h3>Alok Sharma</h3>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-half-o"></i>
+                    </div>
+                </div>
+                
+            </div>
+    </section>
+    
+<!------ Call To Action ------>
+
+<section class="cta">
+    
+       <h1>Enroll For Our Various Online Courses<br>Anywhere From The World</h1>
+        <a href="contact.html" class="hero-btn">CONTACT US</a>
+    
+</section>    
+ 
+<section class="footer-modern">
+
+<div class="footer-grid">
+
+    <div>
+        <h3>About IT-WORLD</h3>
+        <a href="about.html">About Us</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html">Success Stories</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Careers</a>
+    </div>
+
+    <div>
+        <h3>Help & Support</h3>
+        <a href="contact.html">Contact Us</a>
+        <a href="#callback">Admission Help</a>
+        <a href="#">Student Support</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">FAQs</a>
+    </div>
+
+    <div>
+        <h3>Popular Courses</h3>
+        <a href="course.html">RS-CIT</a>
+        <a href="course.html">Tally Prime</a>
+        <a href="course.html">AutoCAD</a>
+        <a href="course.html">O-Level</a>
+        <a href="course.html">Spoken English</a>
+    </div>
+
+    <div>
+        <h3>Professional Courses</h3>
+        <a href="course.html">Web Development</a>
+        <a href="course.html">Graphic Designing</a>
+        <a href="course.html">Digital Marketing</a>
+        <a href="course.html">IELTS</a>
+        <a href="course.html">Personality Development</a>
+    </div>
+
+    <div>
+        <h3>Our Branches</h3>
+        <a href="#">Jaipur</a>
+        <a href="#">Jhunjhunu</a>
+        <a href="#">Sikar</a>
+        <a href="#">New Centers Soon</a>
+    </div>
+
+    <div>
+        <h3>Contact Info</h3>
+        <a href="tel:+917014655193">📞 +91 70146 55193</a>
+        <a href="mailto:iitworld.com">📧 info@itworld.com</a>
+        <a href="#">📍 Rajasthan, India</a>
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fa fa-facebook"></i></a>
+
+            <a href="#"><i class="fa fa-instagram"></i></a>
+
+            <a href="#"><i class="fa fa-youtube-play"></i></a>
+
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+
+            <a href="#"><i class="fa fa-whatsapp"></i></a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+© 2026 IT-WORLD Computer Institute | All Rights Reserved
+</p>
+
+</section>
+  
+  
+<!----JavaScript for toggle menu---->
+<script>
+    var navLinks = document.getElementById("navLinks");
+
+    function showMenu() {
+        navLinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navLinks.style.right = "-200px";
+    }
+
+let slides=document.querySelectorAll(".slide");
+let dots=document.querySelectorAll(".dot");
+let current=0;
+
+function showSlide(index){
+
+slides.forEach(slide=>{
+slide.classList.remove("active");
+});
+
+dots.forEach(dot=>{
+dot.classList.remove("active");
+});
+
+slides[index].classList.add("active");
+dots[index].classList.add("active");
+
+}
+
+document.querySelector(".next").onclick=()=>{
+
+current=(current+1)%slides.length;
+
+showSlide(current);
+
+}
+
+document.querySelector(".prev").onclick=()=>{
+
+current=(current-1+slides.length)%slides.length;
+
+showSlide(current);
+
+}
+
+setInterval(()=>{
+
+current=(current+1)%slides.length;
+
+showSlide(current);
+
+},4000);
+
+</script> 
+    
+</body>
+</html>
